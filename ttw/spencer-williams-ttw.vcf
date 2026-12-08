@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Williams;Spencer;W.;;
+FN:Spencer W. Williams
+ORG:The Three Warfares
+TITLE:Founder and Lead Analyst
+TEL;TYPE=WORK,VOICE:+16193051122
+EMAIL;TYPE=WORK,INTERNET:spencer@threewarfares.com
+URL:https://www.threewarfares.com
+X-SOCIALPROFILE;TYPE=bluesky:https://bsky.app/profile/threewarfares.com
+X-SOCIALPROFILE;TYPE=mastodon:https://infosec.exchange/@threewarfares
+NOTE:Signal: S312.48. The Three Warfares is a Sovereign Edge Inc. publication.
+END:VCARD
